@@ -1,4 +1,4 @@
-// package main
+package main
 
 // import (
 // 	op "at24/operativac2"
